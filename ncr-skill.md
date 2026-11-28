@@ -95,6 +95,13 @@ For an oscillator in its own pane: `ncr.study({ name, overlay: false })` and cal
   `ncr.marks`, `ncr.fundamental`, `ncr.floorsheet`, `ncr.filter`) are slow —
   call them once before the loop, never inside a loop over bars.
 - `while` loops must have a clear exit (error NCR2005).
+- **A script has at most TWO panes: the price pane and ONE own pane.** Every
+  `ncr.plot.pane('new')` call goes to that SAME own pane — a second call does
+  not make a third. Never put two different scales there (an RSI 0–100 and a ±1
+  signal flatten each other). If the user wants several things on different
+  scales, write the main study, and tell them to make the other part a second script.
+- A Trading Horizon signal (below) should be its OWN script whose only own-pane
+  plot is `'signal'` — do not mix it into an indicator script.
 - Strategies: the signal is known at the close of bar i, so fill at the
   **next bar's open** (`open[i + 1]`, `time[i + 1]`) and loop to `n - 1`.
   Use the same id in `entry` and `exit`. Long only for NEPSE.
