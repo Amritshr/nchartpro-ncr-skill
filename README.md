@@ -29,9 +29,11 @@ What I want:
 
 ### Any AI — quick way
 
-1. Press "Copy AI prompt" and paste it into ChatGPT, Claude, Gemini or any AI chat.
-2. Write what you want after "What I want:". Example: "RSI 14 with a 9-day average of the RSI, in its own pane."
-3. If the AI says it cannot open links, press "Download skill file" and attach the file to the chat.
+1. In the Script tab press Ask AI, write what you want, and click ChatGPT, Claude, Gemini or Perplexity.
+2. Press Send in the AI. When it answers, press its "Copy code" button, come back, and press "Paste the AI’s script".
+3. Or press "Copy AI prompt" and paste it into any other AI chat.
+4. Write what you want after "What I want:". Example: "RSI 14 with a 9-day average of the RSI, in its own pane."
+5. If the AI says it cannot open links, press "Download skill file" and attach the file to the chat.
 
 ### ChatGPT — make your own GPT once
 
